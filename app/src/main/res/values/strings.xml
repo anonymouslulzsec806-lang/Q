@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">CayShield</string>
+    <string name="nav_shield">Shield</string>
+    <string name="nav_chain">Chain</string>
+    <string name="nav_audit">Audit</string>
+    <string name="vpn_notification_channel_name">CayShield VPN Tunnel</string>
+    <string name="vpn_notification_channel_desc">Active proxy-chain VPN status and leak-protection alerts</string>
+    <string name="vpn_status_disconnected">Shield Disconnected</string>
+    <string name="vpn_status_connecting">Establishing Tunnel…</string>
+    <string name="vpn_status_connected_proxy">Proxy Chain Active</string>
+    <string name="vpn_status_connected_lockdown">Zero-Leak Lockdown Active</string>
+    <string name="action_connect">Activate Shield</string>
+    <string name="action_disconnect">Disconnect Shield</string>
+    <string name="action_run_audit">Run Live Leak Audit</string>
+    <string name="action_add_hop">Add Proxy Hop</string>
+    <string name="target_island_title">Little Saint James, USVI</string>
+    <string name="target_island_coords">18.3003° N, 64.8253° W</string>
+    <string name="target_island_honest_note">No public VPN or proxy exit node exists on Little Saint James. Supply your own reachable USVI/private exit proxy host below to route traffic through this route, or run Zero-Leak Lockdown to block IPv6, WebRTC UDP, and unprotected traffic.</string>
+</resources>

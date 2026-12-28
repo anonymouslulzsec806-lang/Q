@@ -1,0 +1,6 @@
+{
+  "name": "CayShield",
+  "description": "Multi-hop proxy-chain VPN with DNS, IPv6, and WebRTC leak protection plus live network diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
